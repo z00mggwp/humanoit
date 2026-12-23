@@ -1,3 +1,5 @@
+> **Note:** This fork is no longer actively maintained. The code and releases stay available.
+
 <h1 align="center">Humanoit</h1>
 
 <p align="center">Shape, dress and animate 3D characters in your browser.</p>
